@@ -1,0 +1,28 @@
+<!-- Create a web page that:
+1.Has an array: let colors = ["red", "blue", "green", "yellow"];
+2.Use splice() to replace "green" with "purple".
+3.Then use slice() to make a new array with the first two colors.
+4.Show both arrays in the console. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+<body>
+    <h1>Check the Console</h1>
+    <script>
+        let colors = ["red", "blue", "green", "yellow"];
+        console.log("Original colors array:", colors);
+
+        colors.splice(2, 1, "purple");
+
+        let firstTwoColors = colors.slice(0, 2);
+
+        console.log("Modified colors array:", colors);
+        console.log("New array with first two colors:", firstTwoColors);
+    </script>
+</body>
+</html>

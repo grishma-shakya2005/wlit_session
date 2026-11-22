@@ -1,0 +1,29 @@
+<!-- Create a web page that does the following:
+1.Displays a heading that says: "Watch me grow!"
+2.Includes an input box where the user can enter a number (e.g., 20, 50, 100).
+3.Has a button labeled "Change Font Size".
+4.When the button is clicked, the heading's font size should
+change according to the number entered by the user (in pixels). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id = "heading">Watch me grow !</h1>
+    <input type = "number" id = "fontSize" placeholder = "Enter font size in px">
+    <br><br>
+    <button onclick = "changeFontSize()">Change font size</button>
+
+    <script>
+        function changeFontSize(){
+            var fontSize = document.getElementById("fontSize").value;
+            if(fontSize == "") return;
+            document.querySelector("h1").style.fontSize = fontSize + "px";
+        }  
+    </script>
+</body>
+</html>

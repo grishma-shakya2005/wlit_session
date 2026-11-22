@@ -1,0 +1,71 @@
+<!-- Displays a form that asks for:
+o Text color (e.g., red, blue, #ff0000).
+o Background color (e.g., white, black, #ffffff).
+o The content of the text (e.g., "Hello, World!").
+2.When the user submits the form:
+o The page should display the text below the form with the user's chosen text color, background color, and text content. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Form</title>
+    <style>
+        body{
+            padding: 20px;
+        }
+        label{
+            font-size: 18px;
+            font-weight: bold;
+        }
+        input{
+            margin-bottom: 10px;
+            padding: 5px;
+            font-size: 16px;
+        }
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #output{
+            font-size: 24px;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Style Display</h1>
+    <form id="styleForm">
+        <label for="textcolor">Text Color:</label>
+        <input type="text" id="textcolor" name="textcolor" placeholder="Enter text color" required>
+        <br><br>
+        <label for="bgcolor">Background Color:</label>
+        <input type="text" id="bgcolor" name="bgcolor" placeholder="Enter background color" required>
+        <br><br>
+        <label for="content">Text Content:</label>
+        <input type="text" id="content" name="content" placeholder="Enter text content" required>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="output"></p>
+
+    <script>
+        document.getElementById("styleForm").addEventListener("submit", function (event) {
+            event.preventDefault(); // stop the page from reloading
+
+            var textColor = document.getElementById("textcolor").value;
+            var bgColor = document.getElementById("bgcolor").value;
+            var content = document.getElementById("content").value;
+
+            var output = document.getElementById("output");
+            output.textContent = content;
+            output.style.color = textColor;
+            output.style.backgroundColor = bgColor;
+        });
+    </script>
+</body>
+</html>
